@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="es">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Educativo</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    
+    * {
+      box-sizing: border-box;
+    }
+    
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .smooth-scroll {
+      scroll-behavior: smooth;
+    }
+    
+    .nav-link {
+      transition: all 0.3s ease;
+    }
+    
+    .nav-link:hover {
+      transform: translateY(-2px);
+    }
+    
+    .card {
+      transition: all 0.3s ease;
+    }
+    
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+    
+    .hero-gradient {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    
+    .section-padding {
+      padding: 4rem 1.5rem;
+    }
+    
+    @media (max-width: 768px) {
+      .section-padding {
+        padding: 3rem 1rem;
+      }
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="smooth-scroll"><!-- Navigation -->
+  <nav id="navbar" class="fixed w-full top-0 z-50 shadow-md">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+     <div class="flex-shrink-0">
+      <h1 id="site-title" class="text-xl font-bold">Educación para Todos</h1>
+     </div>
+     <div class="hidden md:flex space-x-8"><a href="#inicio" class="nav-link font-medium">Inicio</a> <a href="#nosotros" class="nav-link font-medium">Nosotros</a> <a href="#contacto" class="nav-link font-medium">Contacto</a> <a href="#blog" class="nav-link font-medium">Blog</a>
+     </div><button id="mobile-menu-btn" class="md:hidden p-2 rounded-md">
+      <svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg></button>
+    </div>
+   </div><!-- Mobile Menu -->
+   <div id="mobile-menu" class="hidden md:hidden">
+    <div class="px-2 pt-2 pb-3 space-y-1"><a href="#inicio" class="block px-3 py-2 rounded-md font-medium">Inicio</a> <a href="#nosotros" class="block px-3 py-2 rounded-md font-medium">Nosotros</a> <a href="#contacto" class="block px-3 py-2 rounded-md font-medium">Contacto</a> <a href="#blog" class="block px-3 py-2 rounded-md font-medium">Blog</a>
+    </div>
+   </div>
+  </nav><!-- Hero Section -->
+  <section id="inicio" class="hero-gradient section-padding mt-16">
+   <div class="max-w-7xl mx-auto text-center">
+    <div class="mb-8">
+     <svg class="w-24 h-24 mx-auto mb-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+     </svg>
+    </div>
+    <h2 id="hero-title" class="text-4xl md:text-5xl font-bold mb-4">Transformando Vidas a Través de la Educación</h2>
+    <p id="hero-subtitle" class="text-xl md:text-2xl mb-8 opacity-90">La educación es la llave que abre las puertas del futuro</p><a href="#nosotros" class="inline-block px-8 py-3 rounded-full font-semibold shadow-lg hover:shadow-xl transition-all"> Conoce Más </a>
+   </div>
+  </section><!-- About Section -->
+  <section id="nosotros" class="section-padding">
+   <div class="max-w-7xl mx-auto">
+    <h2 id="about-title" class="text-3xl md:text-4xl font-bold text-center mb-12">Quiénes Somos</h2>
+    <div class="mb-12 text-center max-w-3xl mx-auto">
+     <p class="text-lg leading-relaxed">Somos una organización dedicada a promover y facilitar el acceso a una educación de calidad para todos. Creemos firmemente que la educación es el pilar fundamental para el desarrollo personal y social, y trabajamos cada día para hacer realidad este derecho universal.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8"><!-- Mission Card -->
+     <div class="card rounded-lg shadow-md p-6">
+      <div class="mb-4">
+       <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+       </svg>
+      </div>
+      <h3 id="mission-title" class="text-xl font-bold text-center mb-3">Nuestra Misión</h3>
+      <p class="text-center">Facilitar el acceso a recursos educativos de calidad, promoviendo el aprendizaje continuo y el desarrollo integral de cada persona, sin importar su origen o condición.</p>
+     </div><!-- Vision Card -->
+     <div class="card rounded-lg shadow-md p-6">
+      <div class="mb-4">
+       <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+       </svg>
+      </div>
+      <h3 id="vision-title" class="text-xl font-bold text-center mb-3">Nuestra Visión</h3>
+      <p class="text-center">Ser referentes en la promoción de la educación inclusiva y de calidad, construyendo una sociedad más justa, equitativa y preparada para los desafíos del futuro.</p>
+     </div><!-- Values Card -->
+     <div class="card rounded-lg shadow-md p-6">
+      <div class="mb-4">
+       <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+       </svg>
+      </div>
+      <h3 id="values-title" class="text-xl font-bold text-center mb-3">Nuestros Valores</h3>
+      <ul class="space-y-2">
+       <li class="flex items-center"><span class="mr-2">✓</span> <span>Excelencia educativa</span></li>
+       <li class="flex items-center"><span class="mr-2">✓</span> <span>Inclusión y equidad</span></li>
+       <li class="flex items-center"><span class="mr-2">✓</span> <span>Innovación constante</span></li>
+       <li class="flex items-center"><span class="mr-2">✓</span> <span>Compromiso social</span></li>
+      </ul>
+     </div>
+    </div>
+   </div>
+  </section><!-- Contact Section -->
+  <section id="contacto" class="section-padding">
+   <div class="max-w-4xl mx-auto text-center">
+    <h2 id="contact-title" class="text-3xl md:text-4xl font-bold mb-8">Contáctanos</h2>
+    <p class="text-lg mb-8">¿Tienes preguntas o deseas más información? Estamos aquí para ayudarte. Contáctanos directamente por WhatsApp y te responderemos a la brevedad.</p>
+    <div class="flex justify-center"><a href="https://wa.me/60030225" target="_blank" rel="noopener noreferrer" id="whatsapp-btn" class="inline-flex items-center px-8 py-4 rounded-full font-semibold text-lg shadow-lg hover:shadow-xl transition-all">
+      <svg class="w-6 h-6 mr-3" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      </svg><span id="whatsapp-text">Contáctanos por WhatsApp</span> </a>
+    </div>
+   </div>
+  </section><!-- Blog Section -->
+  <section id="blog" class="section-padding">
+   <div class="max-w-7xl mx-auto">
+    <h2 id="blog-title" class="text-3xl md:text-4xl font-bold text-center mb-12">Blog Educativo</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"><!-- Blog Post 1 -->
+     <article class="card rounded-lg shadow-md overflow-hidden">
+      <div class="p-6">
+       <div class="mb-4"><span class="inline-block px-3 py-1 text-sm font-semibold rounded-full">Innovación</span>
+       </div>
+       <h3 class="text-xl font-bold mb-3">Tecnología en el Aula del Siglo XXI</h3>
+       <p class="mb-4">Descubre cómo las herramientas digitales están transformando la experiencia educativa y preparando a los estudiantes para el futuro.</p>
+       <div class="flex items-center text-sm">
+        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg><span>15 de Enero, 2024</span>
+       </div>
+      </div>
+     </article><!-- Blog Post 2 -->
+     <article class="card rounded-lg shadow-md overflow-hidden">
+      <div class="p-6">
+       <div class="mb-4"><span class="inline-block px-3 py-1 text-sm font-semibold rounded-full">Consejos</span>
+       </div>
+       <h3 class="text-xl font-bold mb-3">Técnicas de Estudio Efectivas</h3>
+       <p class="mb-4">Aprende métodos comprobados para mejorar tu concentración, retención de información y rendimiento académico.</p>
+       <div class="flex items-center text-sm">
+        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg><span>10 de Enero, 2024</span>
+       </div>
+      </div>
+     </article><!-- Blog Post 3 -->
+     <article class="card rounded-lg shadow-md overflow-hidden">
+      <div class="p-6">
+       <div class="mb-4"><span class="inline-block px-3 py-1 text-sm font-semibold rounded-full">Tendencias</span>
+       </div>
+       <h3 class="text-xl font-bold mb-3">Educación Inclusiva: Un Derecho Universal</h3>
+       <p class="mb-4">Exploramos la importancia de crear entornos educativos accesibles y equitativos para todos los estudiantes.</p>
+       <div class="flex items-center text-sm">
+        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg><span>5 de Enero, 2024</span>
+       </div>
+      </div>
+     </article><!-- Blog Post 4 -->
+     <article class="card rounded-lg shadow-md overflow-hidden">
+      <div class="p-6">
+       <div class="mb-4"><span class="inline-block px-3 py-1 text-sm font-semibold rounded-full">Desarrollo</span>
+       </div>
+       <h3 class="text-xl font-bold mb-3">Habilidades del Futuro</h3>
+       <p class="mb-4">Conoce las competencias clave que los estudiantes necesitan desarrollar para tener éxito en un mundo en constante cambio.</p>
+       <div class="flex items-center text-sm">
+        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg><span>28 de Diciembre, 2023</span>
+       </div>
+      </div>
+     </article><!-- Blog Post 5 -->
+     <article class="card rounded-lg shadow-md overflow-hidden">
+      <div class="p-6">
+       <div class="mb-4"><span class="inline-block px-3 py-1 text-sm font-semibold rounded-full">Motivación</span>
+       </div>
+       <h3 class="text-xl font-bold mb-3">Mantener la Motivación en el Aprendizaje</h3>
+       <p class="mb-4">Estrategias prácticas para mantener el entusiasmo y la dedicación durante todo el proceso educativo.</p>
+       <div class="flex items-center text-sm">
+        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg><span>20 de Diciembre, 2023</span>
+       </div>
+      </div>
+     </article><!-- Blog Post 6 -->
+     <article class="card rounded-lg shadow-md overflow-hidden">
+      <div class="p-6">
+       <div class="mb-4"><span class="inline-block px-3 py-1 text-sm font-semibold rounded-full">Recursos</span>
+       </div>
+       <h3 class="text-xl font-bold mb-3">Plataformas Educativas Gratuitas</h3>
+       <p class="mb-4">Una guía completa de recursos en línea gratuitos para complementar tu educación y expandir tus conocimientos.</p>
+       <div class="flex items-center text-sm">
+        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg><span>15 de Diciembre, 2023</span>
+       </div>
+      </div>
+     </article>
+    </div>
+   </div>
+  </section><!-- Footer -->
+  <footer class="py-8">
+   <div class="max-w-7xl mx-auto px-4 text-center">
+    <p class="mb-2">© 2024 Portal Educativo. Todos los derechos reservados.</p>
+    <p class="text-sm">Comprometidos con la educación de calidad para todos</p>
+   </div>
+  </footer>
+  <script>
+    const defaultConfig = {
+      background_color: "#f8f9fa",
+      surface_color: "#ffffff",
+      text_color: "#2d3748",
+      primary_action_color: "#667eea",
+      secondary_action_color: "#4c51bf",
+      site_title: "Educación para Todos",
+      hero_title: "Transformando Vidas a Través de la Educación",
+      hero_subtitle: "La educación es la llave que abre las puertas del futuro",
+      about_title: "Quiénes Somos",
+      mission_title: "Nuestra Misión",
+      vision_title: "Nuestra Visión",
+      values_title: "Nuestros Valores",
+      contact_title: "Contáctanos",
+      whatsapp_button: "Contáctanos por WhatsApp",
+      blog_title: "Blog Educativo"
+    };
+
+    async function onConfigChange(config) {
+      const backgroundColor = config.background_color || defaultConfig.background_color;
+      const surfaceColor = config.surface_color || defaultConfig.surface_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const primaryActionColor = config.primary_action_color || defaultConfig.primary_action_color;
+      const secondaryActionColor = config.secondary_action_color || defaultConfig.secondary_action_color;
+
+      // Apply colors
+      document.body.style.backgroundColor = backgroundColor;
+      document.getElementById('navbar').style.backgroundColor = surfaceColor;
+      document.getElementById('navbar').style.color = textColor;
+      
+      const navLinks = document.querySelectorAll('.nav-link');
+      navLinks.forEach(link => {
+        link.style.color = textColor;
+      });
+      
+      document.getElementById('site-title').style.color = primaryActionColor;
+      document.getElementById('mobile-menu-btn').style.color = textColor;
+      document.getElementById('mobile-menu').style.backgroundColor = surfaceColor;
+      
+      const heroSection = document.querySelector('.hero-gradient');
+      heroSection.style.color = '#ffffff';
+      
+      const heroButton = heroSection.querySelector('a');
+      heroButton.style.backgroundColor = '#ffffff';
+      heroButton.style.color = primaryActionColor;
+      
+      const aboutSection = document.getElementById('nosotros');
+      aboutSection.style.backgroundColor = backgroundColor;
+      aboutSection.style.color = textColor;
+      
+      document.getElementById('about-title').style.color = textColor;
+      
+      const cards = document.querySelectorAll('.card');
+      cards.forEach(card => {
+        card.style.backgroundColor = surfaceColor;
+        card.style.color = textColor;
+        const svg = card.querySelector('svg');
+        if (svg) {
+          svg.style.color = primaryActionColor;
+        }
+        const heading = card.querySelector('h3');
+        if (heading) {
+          heading.style.color = textColor;
+        }
+      });
+      
+      const contactSection = document.getElementById('contacto');
+      contactSection.style.backgroundColor = surfaceColor;
+      contactSection.style.color = textColor;
+      
+      document.getElementById('contact-title').style.color = textColor;
+      
+      const whatsappBtn = document.getElementById('whatsapp-btn');
+      whatsappBtn.style.backgroundColor = '#25D366';
+      whatsappBtn.style.color = '#ffffff';
+      
+      const blogSection = document.getElementById('blog');
+      blogSection.style.backgroundColor = backgroundColor;
+      blogSection.style.color = textColor;
+      
+      document.getElementById('blog-title').style.color = textColor;
+      
+      const blogCards = blogSection.querySelectorAll('.card');
+      blogCards.forEach(card => {
+        const badge = card.querySelector('span');
+        if (badge) {
+          badge.style.backgroundColor = primaryActionColor;
+          badge.style.color = '#ffffff';
+        }
+      });
+      
+      const footer = document.querySelector('footer');
+      footer.style.backgroundColor = surfaceColor;
+      footer.style.color = textColor;
+
+      // Apply text content
+      document.getElementById('site-title').textContent = config.site_title || defaultConfig.site_title;
+      document.getElementById('hero-title').textContent = config.hero_title || defaultConfig.hero_title;
+      document.getElementById('hero-subtitle').textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+      document.getElementById('about-title').textContent = config.about_title || defaultConfig.about_title;
+      document.getElementById('mission-title').textContent = config.mission_title || defaultConfig.mission_title;
+      document.getElementById('vision-title').textContent = config.vision_title || defaultConfig.vision_title;
+      document.getElementById('values-title').textContent = config.values_title || defaultConfig.values_title;
+      document.getElementById('contact-title').textContent = config.contact_title || defaultConfig.contact_title;
+      document.getElementById('whatsapp-text').textContent = config.whatsapp_button || defaultConfig.whatsapp_button;
+      document.getElementById('blog-title').textContent = config.blog_title || defaultConfig.blog_title;
+    }
+
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [
+          {
+            get: () => config.background_color || defaultConfig.background_color,
+            set: (value) => {
+              config.background_color = value;
+              window.elementSdk.setConfig({ background_color: value });
+            }
+          },
+          {
+            get: () => config.surface_color || defaultConfig.surface_color,
+            set: (value) => {
+              config.surface_color = value;
+              window.elementSdk.setConfig({ surface_color: value });
+            }
+          },
+          {
+            get: () => config.text_color || defaultConfig.text_color,
+            set: (value) => {
+              config.text_color = value;
+              window.elementSdk.setConfig({ text_color: value });
+            }
+          },
+          {
+            get: () => config.primary_action_color || defaultConfig.primary_action_color,
+            set: (value) => {
+              config.primary_action_color = value;
+              window.elementSdk.setConfig({ primary_action_color: value });
+            }
+          },
+          {
+            get: () => config.secondary_action_color || defaultConfig.secondary_action_color,
+            set: (value) => {
+              config.secondary_action_color = value;
+              window.elementSdk.setConfig({ secondary_action_color: value });
+            }
+          }
+        ],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ["site_title", config.site_title || defaultConfig.site_title],
+        ["hero_title", config.hero_title || defaultConfig.hero_title],
+        ["hero_subtitle", config.hero_subtitle || defaultConfig.hero_subtitle],
+        ["about_title", config.about_title || defaultConfig.about_title],
+        ["mission_title", config.mission_title || defaultConfig.mission_title],
+        ["vision_title", config.vision_title || defaultConfig.vision_title],
+        ["values_title", config.values_title || defaultConfig.values_title],
+        ["contact_title", config.contact_title || defaultConfig.contact_title],
+        ["whatsapp_button", config.whatsapp_button || defaultConfig.whatsapp_button],
+        ["blog_title", config.blog_title || defaultConfig.blog_title]
+      ]);
+    }
+
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    const mobileMenuLinks = document.querySelectorAll('#mobile-menu a');
+    mobileMenuLinks.forEach(link => {
+      link.addEventListener('click', function() {
+        document.getElementById('mobile-menu').classList.add('hidden');
+      });
+    });
+
+    // Initialize SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99a51a85c2d2e7ad',t:'MTc2MjQzNzQ4NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
